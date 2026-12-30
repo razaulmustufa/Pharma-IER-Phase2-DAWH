@@ -1,0 +1,9 @@
+**/ier_data/
+**/ier_batches/
+**/.pbi/
+.env*
+*.mp4
+*.pbix
+__pycache__/
+*.pyc
+~$*
